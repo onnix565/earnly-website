@@ -55,7 +55,16 @@
       href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.1/mapbox-gl-geocoder.css"
       rel="stylesheet"
     />
-  </head>
+  <script>
+  // Fix all absolute paths for GitHub Pages automatically
+  (function() {
+    const base = document.createElement('base');
+    base.href = window.location.origin + '/earnly-website/';
+    document.head.prepend(base);
+  })();
+</script>
+
+</head>
   <body class="w-element">
     <div class="w-box">
       <div style="display: contents">
